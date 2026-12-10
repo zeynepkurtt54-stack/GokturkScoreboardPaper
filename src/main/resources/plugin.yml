@@ -1,0 +1,14 @@
+name: GokturkScoreboardPaper
+version: 1.0.0
+main: com.gokturk.scoreboard.GokturkScoreboardPlugin
+api-version: '1.21.11'
+author: Gokturk
+softdepend:
+  - LuckPerms
+  - Vault
+  - PlaceholderAPI
+commands:
+  sb:
+    description: Scoreboard ayarlarini yeniler.
+    usage: /sb reload
+    
